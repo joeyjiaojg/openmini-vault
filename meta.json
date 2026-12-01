@@ -7,9 +7,9 @@
   "users": [
     {
       "name": "joey",
-      "salt": "RrGTaKzREgVtHIY5k4b/aA==",
+      "salt": "D+S4q2Im/snFIsa+cdiCOQ==",
       "iter": 200000,
-      "wrap": "T01WMeOZ5bxVQmgt0bONqOXkVFvCOK7d5KaB1naCpgw2Sx4BZWonoRo8SLs0+ldy9AYjAapEuaOrBqjlcCbUoQ=="
+      "wrap": "T01WMRbWrxp/hSOd+pnWZwcfHhDrbRKpUwEbe81jXshVXRKBjzx4FZsoPB/2AULV9sWc4gDF4/SeugXh3kOkYg=="
     }
   ],
   "note": "全部文件 AES-256-GCM 加密；主密钥随机生成，每个账号各有一份用口令派生的密钥信封，仓里不含密钥或明文。"
