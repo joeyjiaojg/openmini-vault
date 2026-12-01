@@ -3,13 +3,13 @@
   "kdf": "PBKDF2-HMAC-SHA256",
   "iter": 200000,
   "catalog": "catalog.enc",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "users": [
     {
       "name": "joey",
-      "salt": "vPeK5OcV8KrfJJkCBaRaIA==",
+      "salt": "UMJyFryzMtjNuUuubypadQ==",
       "iter": 200000,
-      "wrap": "T01WMdZYaJ4he0IB9qE1Pc0AZvc9xw8zVlzenJ8N1xleSK+vXpDC5hMfE/IiWmgekXGZr1+klewmR4M0vrvicQ=="
+      "wrap": "T01WMdAbgnYqrA9fdqXZ/jzV2v2NG+VWAdeMJ8WJcemTpJZK18V1oYEDkFDWCRszbERg5XbOL+FQ/o+yHd0xQw=="
     }
   ],
   "note": "全部文件 AES-256-GCM 加密；主密钥随机生成，每个账号各有一份用口令派生的密钥信封，仓里不含密钥或明文。"
